@@ -1,1 +1,1 @@
-- [IRSA](dfd)
+- [IRSA](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/IRSA.md)
