@@ -1,2 +1,3 @@
 - [IRSA](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/IRSA.md)
 - [EBS-CSI-Driver](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/EBS-CSI-driver.md)
+- [OIDC](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/OIDC.md#oidc-openid-connect--explained-from-a-devops-perspective)
