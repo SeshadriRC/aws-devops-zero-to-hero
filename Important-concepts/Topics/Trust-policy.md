@@ -156,6 +156,9 @@ Expected output will contain something similar to:
 }
 ```
 
+<img width="1715" height="613" alt="image" src="https://github.com/user-attachments/assets/0b35f20e-b3c1-4d17-bb62-450d784bfd3e" />
+
+
 Notice:
 
 ```plaintext
