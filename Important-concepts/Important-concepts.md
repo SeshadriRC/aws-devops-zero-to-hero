@@ -3,3 +3,4 @@
 - [NAT-Gateway](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/NAT-gateway.md)
 - [OIDC](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/OIDC.md#oidc-openid-connect--explained-from-a-devops-perspective)
 - [Trust-Policy](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/Trust-policy.md)
+- [When designing a VPC architecture, should a Load Balancer be placed in a public subnet or private subnet? Why?](https://github.com/SeshadriRC/aws-devops-zero-to-hero/blob/main/Important-concepts/Topics/LB-Public.md)
