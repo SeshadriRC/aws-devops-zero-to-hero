@@ -1,4 +1,9 @@
-Yes. Both perform the **same operation**: associate an IAM OIDC identity provider with your EKS cluster.
+## Why does IRSA need EKS?
+
+IRSA allows a Kubernetes ServiceAccount to assume an AWS IAM Role without storing AWS Access Keys or Secret Access Keys inside a pod.
+
+<img width="982" height="530" alt="image" src="https://github.com/user-attachments/assets/a0d05ab5-f981-4f8c-bec7-80db97e1b7fa" />
+
 
 ### **1. CLI approach**
 
