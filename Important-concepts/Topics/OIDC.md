@@ -1,3 +1,7 @@
+## What is Federation
+
+---
+
 # **OIDC (OpenID Connect) – Explained from a DevOps perspective**
 
 In DevOps, **OIDC is mainly used to provide secure, passwordless authentication between CI/CD pipelines, Kubernetes workloads and cloud platforms such as AWS.**
@@ -318,3 +322,61 @@ Try again
 2. EKS ServiceAccount → OIDC → AWS STS → IAM Role → S3 access.
 
 If you can explain these two flows with a diagram and troubleshoot an `AccessDenied` error, you'll have a strong practical understanding of OIDC.
+
+---
+**Federation means establishing a trusted relationship between two different systems so that one system can recognize and trust the identity authenticated by another system.**
+
+Let's understand this using our GitHub Actions + AWS example.
+
+### **Without federation**
+
+Imagine GitHub Actions wants to access AWS.
+
+1. You create an AWS IAM User.
+2. Generate Access Key and Secret Access Key.
+3. Store them in GitHub Secrets.
+4. GitHub Actions uses those credentials to access AWS.
+
+Here, you're manually sharing AWS credentials with GitHub.
+
+### **With federation (OIDC)**
+
+Instead:
+
+1. GitHub Actions requests an identity token from GitHub.
+2. AWS trusts GitHub through an OIDC Identity Provider configuration.
+3. GitHub presents its token to AWS STS.
+4. AWS verifies the token and checks its IAM Role trust policy.
+5. AWS STS issues temporary credentials.
+
+No permanent AWS credentials need to be stored in GitHub.
+
+### **Visual comparison**
+
+**Without federation**
+
+<img width="931" height="277" alt="image" src="https://github.com/user-attachments/assets/d36dfd63-3b9f-4d85-9743-1bfdf9b882b3" />
+
+
+**With federation**
+
+<img width="858" height="381" alt="image" src="https://github.com/user-attachments/assets/b34849a9-d837-4037-99c5-7b1e13915d48" />
+
+
+Temporary credentials
+
+AWS Resources
+
+### **Remember this for interviews**
+
+**Identity federation** is a mechanism that allows one system to trust the identity authenticated by another system, without requiring separate long-term credentials.
+
+For example:
+
+- GitHub Actions → AWS using OIDC.
+- Kubernetes ServiceAccount → AWS using IRSA.
+- Corporate identity provider → AWS using SAML federation.
+
+**Simple analogy:** You have an employee ID issued by Company A. Company B trusts Company A's identity verification, so you don't need to create an entirely new identity in Company B. That's the basic idea behind federation.
+
+---
